@@ -161,7 +161,7 @@ function loadRoomBackground() {
     
     testImage.onload = function() {
         // Если картинка загрузилась успешно
-        roomBackground.style.backgroundImage = 'url("images/mom-room.jpg")';
+        roomBackground.style.backgroundImage = 'url("main/mom-room.jpg")';
         roomBackground.style.backgroundSize = 'cover';
         roomBackground.style.backgroundPosition = 'center';
         roomBackground.innerHTML = ''; // Убираем заглушку
